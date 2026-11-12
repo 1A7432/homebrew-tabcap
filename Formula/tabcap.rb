@@ -9,24 +9,24 @@
 class Tabcap < Formula
   desc "Browser for AI agents: background tabs, a11y-tree refs, recorded traffic"
   homepage "https://github.com/1A7432/tabcap"
-  version "0.9.1"
+  version "1.0.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/1A7432/tabcap/releases/download/v0.9.1/tabcap-v0.9.1-darwin-arm64.tar.gz"
-      sha256 "55fcba461aac3e5b286ab222dbf35d56718aeb93e338460c6a5709677a0dfdde"
+      url "https://github.com/1A7432/tabcap/releases/download/v1.0.0/tabcap-v1.0.0-darwin-arm64.tar.gz"
+      sha256 "0891a26cc70a0169f2d1e91dc2455fb14c1b94e54548011f534dfd260b0f5e64"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/1A7432/tabcap/releases/download/v0.9.1/tabcap-v0.9.1-linux-x64.tar.gz"
-      sha256 "e43520ec9191cbf9ee6a825e6e49f87214db9fbb7f5aabec34a737204005789c"
+      url "https://github.com/1A7432/tabcap/releases/download/v1.0.0/tabcap-v1.0.0-linux-x64.tar.gz"
+      sha256 "8b5fb9b72a886800819aa4b0164c2a772e3b30149608b5909a2457bd097824c4"
     end
     on_arm do
-      url "https://github.com/1A7432/tabcap/releases/download/v0.9.1/tabcap-v0.9.1-linux-arm64.tar.gz"
-      sha256 "f31b3510a51e15c75cfaffae28b4dffc5170023b40155eee9284b7e5a001c3ce"
+      url "https://github.com/1A7432/tabcap/releases/download/v1.0.0/tabcap-v1.0.0-linux-arm64.tar.gz"
+      sha256 "dad59899f3cf320e71a61aeaf2a85c148cfbf2b03eee4841d8df15a6b447af11"
     end
   end
 
